@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeAlpha — Language Translation Tool</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="badge">CodeAlpha AI Internship • Task 1</div>
+      <h1>Language Translation Tool</h1>
+      <p>Translate text across languages with instant speech playback and one-click copy.</p>
+    </header>
+
+    <main class="translator-card">
+      <div class="controls-bar">
+        <div class="lang-select-group">
+          <label for="source-lang">Source Language</label>
+          <select id="source-lang"></select>
+        </div>
+
+        <button id="swap-btn" class="icon-btn" title="Swap Languages" aria-label="Swap Languages">
+          ⇄
+        </button>
+
+        <div class="lang-select-group">
+          <label for="target-lang">Target Language</label>
+          <select id="target-lang"></select>
+        </div>
+      </div>
+
+      <div class="panels-grid">
+        <section class="text-panel">
+          <div class="panel-header">
+            <span>Enter Text</span>
+            <div class="panel-actions">
+              <button id="speak-source-btn" class="action-btn" title="Listen to source text">🔊 Listen</button>
+              <button id="clear-btn" class="action-btn" title="Clear text">✕ Clear</button>
+            </div>
+          </div>
+          <textarea
+            id="source-text"
+            placeholder="Type or paste text to translate... (Press Ctrl+Enter to translate)"
+            maxlength="5000"
+          ></textarea>
+          <div class="panel-footer">
+            <span id="char-count">0 / 5000</span>
+            <span id="detected-badge" class="meta-pill hidden"></span>
+          </div>
+        </section>
+
+        <section class="text-panel output-panel">
+          <div class="panel-header">
+            <span>Translated Text</span>
+            <div class="panel-actions">
+              <button id="speak-target-btn" class="action-btn" title="Listen to translation" disabled>🔊 Listen</button>
+              <button id="copy-btn" class="action-btn" title="Copy translation" disabled>📋 Copy</button>
+            </div>
+          </div>
+          <div id="translated-output" class="output-box" aria-live="polite">
+            <span class="placeholder">Your translation will appear here...</span>
+          </div>
+          <div class="panel-footer">
+            <span id="provider-badge" class="meta-pill hidden"></span>
+            <span id="status-msg" class="status-msg"></span>
+          </div>
+        </section>
+      </div>
+
+      <div class="submit-row">
+        <button id="translate-btn" class="primary-btn">Translate Text</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "category": "Internship",
+    "question": "How many tasks do I need to complete for the CodeAlpha AI internship?",
+    "answer": "To be eligible for the CodeAlpha internship completion certificate, you must complete a minimum of 2 or 3 tasks out of the 4 listed AI tasks. Submitting only 1 task is considered incomplete."
+  },
+  {
+    "id": 2,
+    "category": "Submission",
+    "question": "How do I submit my completed CodeAlpha project?",
+    "answer": "Upload your complete source code to a GitHub repository named CodeAlpha_ProjectName, post a video explanation of your project on LinkedIn tagging @CodeAlpha with the GitHub repo link, and submit your work through the official Submission Form shared in your WhatsApp group."
+  },
+  {
+    "id": 3,
+    "category": "Submission",
+    "question": "What should I name my GitHub repository?",
+    "answer": "Your GitHub repository should follow the naming format CodeAlpha_ProjectName (for example, CodeAlpha_LanguageTranslationTool or CodeAlpha_ChatbotForFAQs)."
+  },
+  {
+    "id": 4,
+    "category": "Certificate",
+    "question": "What perks and certificates are included in the internship?",
+    "answer": "Interns receive an Internship Offer Letter, a QR-Verified Completion Certificate, a Unique ID Certificate, a Letter of Recommendation (based on performance), Job Opportunities / Placement Support, and Resume Building Support."
+  },
+  {
+    "id": 5,
+    "category": "Certificate",
+    "question": "Will I get a certificate if I submit only one task?",
+    "answer": "No. Submitting only one task is considered incomplete, and certificates will not be issued unless you complete at least two or three tasks."
+  },
+  {
+    "id": 6,
+    "category": "Tasks",
+    "question": "What is Task 1 Language Translation Tool?",
+    "answer": "Task 1 requires building a user interface where users can enter text, select source and target languages, send the text to a translation API (like Google Translate or Microsoft Translator), and display the translated result, optionally with copy and text-to-speech features."
+  },
+  {
+    "id": 7,
+    "category": "Tasks",
+    "question": "What is Task 2 Chatbot for FAQs?",
+    "answer": "Task 2 requires collecting FAQs on a topic or product, preprocessing the text using NLP techniques (tokenization, cleaning, stopword removal), matching user questions with the most similar FAQ using cosine similarity or intent matching, and displaying the best answer in a chat UI."
+  },
+  {
+    "id": 8,
+    "category": "Tasks",
+    "question": "What is Task 3 Music Generation with AI?",
+    "answer": "Task 3 involves collecting MIDI music data, preprocessing note sequences (e.g., with music21), training a deep learning model like an RNN/LSTM or GAN to learn music patterns, and generating new MIDI or audio sequences."
+  },
+  {
+    "id": 9,
+    "category": "Tasks",
+    "question": "What is Task 4 Object Detection and Tracking?",
+    "answer": "Task 4 involves capturing real-time video from a webcam or video file using OpenCV, detecting objects with a pre-trained model like YOLO or Faster R-CNN, drawing bounding boxes, and tracking objects with algorithms like SORT or Deep SORT."
+  },
+  {
+    "id": 10,
+    "category": "NLP",
+    "question": "How does cosine similarity work in this FAQ chatbot?",
+    "answer": "Both the stored FAQ questions and your input question are preprocessed into clean tokens and converted into TF-IDF vectors. Cosine similarity measures the angle between these vectors (from 0 to 1) to find the FAQ question with the closest meaning."
+  },
+  {
+    "id": 11,
+    "category": "NLP",
+    "question": "What text preprocessing steps are used by the chatbot?",
+    "answer": "The chatbot converts text to lowercase, removes punctuation and special characters, tokenizes words, removes common stopwords (like 'is', 'the', 'what'), and normalizes/lemmatizes words so variations match accurately."
+  },
+  {
+    "id": 12,
+    "category": "Support",
+    "question": "How can I contact CodeAlpha support?",
+    "answer": "You can reach CodeAlpha via their website (www.codealpha.tech), WhatsApp (+91 9336576683), or email at services@codealpha.tech and services.codealpha@gmail.com."
+  },
+  {
+    "id": 13,
+    "category": "LinkedIn",
+    "question": "Do I need to post a video on LinkedIn?",
+    "answer": "Yes! According to the intern instructions, you should share your internship status on LinkedIn tagging @CodeAlpha, and post a video explanation of each completed project along with its GitHub repository link."
+  },
+  {
+    "id": 14,
+    "category": "Setup",
+    "question": "What Python libraries are used in this FAQ chatbot?",
+    "answer": "This FAQ chatbot uses scikit-learn (TfidfVectorizer and cosine_similarity) for vectorization and similarity matching, along with NLTK (with a built-in pure-Python fallback) for text preprocessing and tokenization."
+  }
+]

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeAlpha — FAQ Chatbot</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="chat-shell">
+    <header class="chat-header">
+      <div class="header-top">
+        <span class="badge">CodeAlpha AI Internship • Task 2</span>
+        <span id="nlp-badge" class="badge secondary">NLP Engine: Loading...</span>
+      </div>
+      <h1>FAQ Assistant Chatbot</h1>
+      <p>Ask anything about the CodeAlpha AI Internship, tasks, submissions, or NLP cosine similarity.</p>
+    </header>
+
+    <section class="quick-prompts" id="quick-prompts">
+      <span class="quick-label">Try asking:</span>
+      <div id="prompt-chips" class="chips-row"></div>
+    </section>
+
+    <main class="chat-window" id="chat-window" aria-live="polite">
+      <div class="msg-row bot">
+        <div class="avatar">AI</div>
+        <div class="bubble">
+          Hello! I'm the CodeAlpha FAQ Chatbot. Ask me a question and I'll match it using NLP preprocessing and TF-IDF cosine similarity.
+        </div>
+      </div>
+    </main>
+
+    <form id="chat-form" class="chat-input-bar">
+      <input
+        id="user-input"
+        type="text"
+        placeholder="Type your question here..."
+        autocomplete="off"
+        required
+      />
+      <button type="submit" id="send-btn">Send</button>
+    </form>
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+</html>
